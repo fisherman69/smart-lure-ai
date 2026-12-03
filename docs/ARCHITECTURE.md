@@ -100,7 +100,7 @@ Not implemented. UUIDs are unassigned. This table is a discussion starter for Ph
 | Strike candidate | Notify, lure to phone | Time, a few features, a confidence the angler can ignore |
 | Hint echo | Read | Last pattern, retrieve note, and depth note the lure accepted |
 
-Packets should carry a schema version so a later phone can refuse a firmware it does not understand. Bytes are unspecified until a Phase 3 issue freezes them.
+Packets should carry a schema version so a later phone can refuse a firmware it does not understand. Bytes are unspecified until a Phase 3 issue freezes them. The session-log row the phone stores is defined in [Session log](session-log.md).
 
 ## Strike detection, as a goal
 
